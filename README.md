@@ -11,11 +11,19 @@ an accessibility annotation Figma plugin
 
 ## Intro
 
-<img alt="plugin version 17" src="previews/v17/include_banner.png" />
+<img alt="plugin version 18" src="previews/v17/include_banner.png" />
 
 The eBay Include accessibility annotation Figma plugin is a tool to make annotating for accessibility (a11y) easier — easier for designers to spec and easier for developers to understand what is required.
 
-The plugin was developed by members of the accessibility and design teams at eBay and is released for public use on Figma. You can view and install the latest version of the plugin [here](https://www.figma.com/community/plugin/1208180794570801545/Include%3A-an-accessibility-annotation-tool).
+The plugin was developed by members of the accessibility and design teams at eBay and is released for public use on Figma. [View and install the latest version of the plugin](https://www.figma.com/community/plugin/1208180794570801545/Include%3A-an-accessibility-annotation-tool).
+
+## What's new in v18
+
+Version 18 fixes some bugs with the color contrast step:
+
+- fixed the contrast scan stalling on text layers with mixed font styles
+- scan errors now show a message instead of an endless loading spinner
+- text fully outside the frame, or hidden by a clipping frame, is skipped and counted in a note; partly visible text is still scored
 
 ## What's new in v17
 
@@ -52,20 +60,20 @@ Open source code:
 **Near term bug fixes & improvements**
 
 - [ ] Scan for svg (alternative text)
-- [X] Add delete in multiple steps (v14)
-- [X] Add images manually in Alternative text step (v14)
-- [X] Add ability to edit landmarks (v12)
-- [X] Placing new arrow annotation below at end of previously placed arrow (v11)
-- [X] Touch target (v11)
-- [X] Updates for keyboard navigation (v10)
-- [X] Generate Responsive Designs from a single design (v10)
-- [X] Rename landmarks to use the HTML names (e.g. footer) and not aria roles (e.g. contentinfo).
+- [x] Add delete in multiple steps (v14)
+- [x] Add images manually in Alternative text step (v14)
+- [x] Add ability to edit landmarks (v12)
+- [x] Placing new arrow annotation below at end of previously placed arrow (v11)
+- [x] Touch target (v11)
+- [x] Updates for keyboard navigation (v10)
+- [x] Generate Responsive Designs from a single design (v10)
+- [x] Rename landmarks to use the HTML names (e.g. footer) and not aria roles (e.g. contentinfo).
 
 **Future explorations**
 
-- [X] Touch target revision (v15)
-- [X] Split between focus & reading order (v16)
-- [X] Dev Mode inspect experience for developers (v17)
+- [x] Touch target revision (v15)
+- [x] Split between focus & reading order (v16)
+- [x] Dev Mode inspect experience for developers (v17)
 - [ ] Pointer gestures
 - [ ] Interactive elements step
 - [ ] Use of AI to generate labels
